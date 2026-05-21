@@ -39,7 +39,7 @@ You can go through each section sequentially or jump to the one you need.
 Feel free to:
 - Open an issue for feedback
 - Suggest improvements
-- Request additional sections
+- Request additional sections!
 
 ---
 
